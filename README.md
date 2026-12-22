@@ -1,2 +1,0 @@
-# RullzShop-
-Aplikasi RullzShop Marketplace 
